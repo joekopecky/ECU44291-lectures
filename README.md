@@ -16,6 +16,7 @@ One folder per week. Before each lecture the blank notebook is posted; after it,
 | 8 | [lecture08_calibration_blank.ipynb](week08/lecture08_calibration_blank.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joekopecky/ECU44291-lectures/blob/main/week08/lecture08_calibration.ipynb) (complete) | [lecture08_calibration.ipynb](week08/lecture08_calibration.ipynb), [code and data](week08/code) |
 | 9 | [lecture09_policy_blank.ipynb](week09/lecture09_policy_blank.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joekopecky/ECU44291-lectures/blob/main/week09/lecture09_policy.ipynb) (complete) | [lecture09_policy.ipynb](week09/lecture09_policy.ipynb) |
 | 10 | [lecture10_uncertainty_blank.ipynb](week10/lecture10_uncertainty_blank.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joekopecky/ECU44291-lectures/blob/main/week10/lecture10_uncertainty.ipynb) (complete) | [lecture10_uncertainty.ipynb](week10/lecture10_uncertainty.ipynb), [code](week10/code) |
+| 11 | no blank copy: nothing in it is a task | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joekopecky/ECU44291-lectures/blob/main/week11/lecture11_heterogeneous_agents.ipynb) (complete) | [lecture11_heterogeneous_agents.ipynb](week11/lecture11_heterogeneous_agents.ipynb), [code](week11/code) |
 
 ## Tutorials
 
